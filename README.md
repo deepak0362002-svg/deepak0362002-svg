@@ -34,6 +34,14 @@ just the files on your device. Now on Google Play.
 
 ## Selected work
 
+**Supermarket POS**<br>
+A PHP/MySQL point-of-sale and inventory system for a supermarket - barcode-driven
+checkout with invoices and returns, purchases and supplier ledgers, Admin/Manager/Cashier
+roles, and a profit-and-loss report that reconciles revenue, cost of goods sold and
+expenses.
+
+`PHP` `MySQL` `Barcode` `Inventory`
+
 **MT5 Trading Bots**<br>
 Three expert advisors for MetaTrader 5 - SMA/EMA crossover, SuperTrend, and a
 compounding-ladder system. MQL5 for execution, Python for research and reporting,
@@ -79,6 +87,8 @@ stories people finish watching.
 <p>
   <img alt="Android" src="https://img.shields.io/badge/-Android-161B22?style=flat-square&logo=android&logoColor=3DDC84">
   <img alt="MetaTrader 5" src="https://img.shields.io/badge/-MetaTrader%205-161B22?style=flat-square">
+  <img alt="PHP" src="https://img.shields.io/badge/-PHP-161B22?style=flat-square&logo=php&logoColor=777BB4">
+  <img alt="MySQL" src="https://img.shields.io/badge/-MySQL-161B22?style=flat-square&logo=mysql&logoColor=4479A1">
   <img alt="Flask" src="https://img.shields.io/badge/-Flask-161B22?style=flat-square&logo=flask&logoColor=white">
   <img alt="WebSockets" src="https://img.shields.io/badge/-WebSockets-161B22?style=flat-square">
   <img alt="Git" src="https://img.shields.io/badge/-Git-161B22?style=flat-square&logo=git&logoColor=F05032">
